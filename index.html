@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitalis | Innovazione Farmaceutica</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="logo.jpg" type="image/jpeg">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family:'Inter',sans-serif; color:#1f2933; background-color:#fff; line-height:1.7; }
+        .container { max-width:1100px; margin:auto; padding:0 20px; }
+
+        /* NAVBAR */
+        header { background:#fff; border-bottom:1px solid #e5e7eb; position:sticky; top:0; z-index:100; }
+        .nav { display:flex; justify-content:space-between; align-items:center; padding:15px 0; }
+        .logo-area { display:flex; align-items:center; gap:12px; }
+        .logo-area img { height:42px; width:auto; }
+        .logo-area span { font-size:1.5rem; font-weight:700; color:#0f766e; }
+        nav a { margin-left:25px; text-decoration:none; color:#374151; font-weight:500; }
+        nav a:hover { color:#0f766e; }
+        .btn { background:#0f766e; color:white !important; padding:8px 16px; border-radius:6px; }
+
+        /* HERO */
+        .hero { background:linear-gradient(135deg,#0f766e,#14b8a6); color:white; padding:110px 0; text-align:center; }
+        .hero img { height:90px; margin-bottom:25px; }
+        .hero h1 { font-size:2.8rem; font-weight:700; margin-bottom:20px; }
+        .hero p { max-width:750px; margin:auto; font-size:1.15rem; opacity:0.95; }
+
+        /* SECTIONS */
+        section { padding:80px 0; }
+        section.light { background:#f8fafc; }
+        section h2 { font-size:2rem; margin-bottom:20px; color:#0f766e; }
+
+        /* CARDS */
+        .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:25px; margin-top:40px; }
+        .card { background:#fff; padding:30px; border-radius:14px; box-shadow:0 12px 30px rgba(0,0,0,0.06); }
+        .card h3 { margin-bottom:10px; color:#0f766e; }
+
+        /* TEAM */
+        ul { margin-top:20px; padding-left:20px; }
+        ul li { margin-bottom:10px; }
+
+        /* FOOTER */
+        footer { background:#0f766e; color:white; text-align:center; padding:25px 0; font-size:0.9rem; }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container nav">
+        <div class="logo-area">
+            <img src="logo.jpg" alt="Vitalis logo">
+            <span>Vitalis</span>
+        </div>
+        <nav>
+            <a href="#about">Chi siamo</a>
+            <a href="#mission">Missione</a>
+            <a href="#team">Team</a>
+            <a href="#contact" class="btn">Contatti</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <img src="logo.jpg" alt="Vitalis logo">
+        <h1>Innovazione per la Salute<br>e il Benessere</h1>
+        <p>
+            VITALIS nasce nel 2025 da noi quattro lavoratori, uniti dal desiderio di innovare il mondo della sanità. Tutto è partito da una domanda semplice ma fondamentale: come possiamo usare la tecnologia per migliorare davvero la salute e la qualità della vita delle persone? Da qui abbiamo deciso di creare VITALIS, con l’obiettivo di sviluppare soluzioni nuove e tecnologiche, capaci di rendere la sanità più moderna, efficiente e accessibile. Crediamo in un approccio che metta il paziente al centro e guardi al futuro della salute con responsabilità e visione.
+        </p>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <h2>Chi siamo</h2>
+        <p>
+            Siamo un team di quattro professionisti con competenze complementari nel settore farmaceutico, uniti dalla passione per l’innovazione e la salute.
+        </p>
+    </div>
+</section>
+
+<section id="mission" class="light">
+    <div class="container">
+        <h2>La nostra missione</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Ricerca</h3>
+                <p>Innovazione continua basata su evidenze scientifiche solide.</p>
+            </div>
+            <div class="card">
+                <h3>Qualità</h3>
+                <p>Standard elevati di sicurezza, controllo e conformità normativa.</p>
+            </div>
+            <div class="card">
+                <h3>Persone</h3>
+                <p>Centralità del paziente, etica e responsabilità sociale.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="team">
+    <div class="container">
+        <h2>Il team</h2>
+        <p>Vitalis è composta da quattro professionisti specializzati in:</p>
+        <ul>
+            <li>Ricerca e Sviluppo</li>
+            <li>Controllo Qualità</li>
+            <li>Regolatorio & Compliance</li>
+            <li>Strategia e gestione aziendale</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact" class="light">
+    <div class="container">
+        <h2>Contatti</h2>
+        <p>
+            📧 <strong>Email:</strong> info@vitalispharma.com<br>
+            📍 <strong>Sede:</strong> Italia<br>
+            🧪 <strong>Fondata:</strong> 2025
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Vitalis – Innovazione per la Salute e il Benessere</p>
+</footer>
+
+</body>
+</html>
